@@ -1,0 +1,33 @@
+{
+  "id": "statping-ng",
+  "recipe": "statping-ng-v1",
+  "version": "0.93.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-statping-ng#readme",
+  "official": "https://github.com/statping-ng/statping-ng",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Statping-ng",
+      "auth": "Statping-ng contributors",
+      "descript": "Check the availability of services and publish a status page from your NAS.",
+      "important": "Status page and administration on port 19179. Refer to the first login and data backup guide.",
+      "release_note": "First TOS release with SQLite and locally generated credentials."
+    },
+    "zh-cn": {
+      "name": "Statping-ng",
+      "auth": "Statping-ng contributors",
+      "descript": "在 NAS 上监测服务可用性并发布状态页。",
+      "important": "状态页和管理界面使用 19179 端口。请阅读首次登录和数据备份说明。",
+      "release_note": "首次发布 TOS 版本，提供 SQLite 和本地生成的凭据。"
+    },
+    "zh-hk": {
+      "name": "Statping-ng",
+      "auth": "Statping-ng contributors",
+      "descript": "在 NAS 上監測服務可用性並發佈狀態頁。",
+      "important": "狀態頁及管理介面使用 19179 連接埠。請閱讀首次登入及資料備份說明。",
+      "release_note": "首次發佈 TOS 版本，提供 SQLite 及本機產生的憑證。"
+    }
+  }
+}
