@@ -4,7 +4,7 @@ The NAS administrator operates the instance and controls accounts, monitoring ta
 
 ## Processing and storage
 
-The app stores monitoring targets, service names, checks and response timing, incidents, settings, protected credentials, and user records. A status page can reveal service labels and availability to its viewers. The `/app` Docker volume holds SQLite data, configuration, generated setup credentials and logs. Log records can include addresses, request paths, and monitoring errors.
+The app stores monitoring targets, service names, checks and response timing, incidents, settings, protected credentials, and user records. A status page can reveal service labels and availability to its viewers. The TOS app data directory mounted at `/app` holds SQLite data, configuration, generated setup credentials and logs. Log records can include addresses, request paths, and monitoring errors.
 
 ## Sharing and external services
 
